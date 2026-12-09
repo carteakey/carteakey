@@ -1,9 +1,5 @@
 # Hi, I'm Kartikey 👋
 
-<img src="https://komarev.com/ghpvc/?username=carteakey&label=Visitors&color=0e75b6&style=flat" alt="carteakey" />
-
-I build local-first AI tools and benchmark everything.
-
 ## What I'm doing
 
 - Building local-first AI tools, mostly on hardware I own
@@ -23,3 +19,5 @@ I build local-first AI tools and benchmark everything.
 
 - **[L3MS](https://github.com/carteakey/l3ms)**: a local multi-modal model stack, running and orchestrating models locally.
 - **[server-compose](https://github.com/carteakey/server-compose)**: sample Docker Compose files for self-hosted apps.
+
+<img src="https://komarev.com/ghpvc/?username=carteakey&label=Visitors&color=0e75b6&style=flat" alt="carteakey" />
