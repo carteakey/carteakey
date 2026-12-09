@@ -1,6 +1,6 @@
-# I build local-first AI tools, and keep the receipts.
+# I build local-first AI tools, and show my work.
 
-I'm Kartikey, a data analyst in Toronto who builds local-first AI tools and keeps the receipts: tracking token use, orchestrating coding agents, tidying files and meetings, mostly on hardware I own. I write up the benchmarks and dead ends at **[carteakey.dev](https://carteakey.dev)**.
+I'm Kartikey, a data analyst in Toronto who builds local-first AI tools and shows the work: tracking token use, orchestrating coding agents, tidying files and meetings, mostly on hardware I own. I write up the benchmarks and dead ends at **[carteakey.dev](https://carteakey.dev)**.
 
 ## Shipping now
 
