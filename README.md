@@ -2,7 +2,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=carteakey&label=Visitors&color=0e75b6&style=flat" alt="carteakey" />
 
-I build local-first AI tools, and show my work.
+I build local-first AI tools and benchmark everything.
 
 ## What I'm doing
 
