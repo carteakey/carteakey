@@ -8,16 +8,16 @@
 
 ## Shipping now
 
-- **[Tokemon](https://github.com/carteakey/tokemon)** ([tokemon.lol](https://tokemon.lol)): tracks token use and cost across every coding agent I run.
-- **[Orcherd](https://github.com/carteakey/orcherd)** ([orcherd.xyz](https://orcherd.xyz)): runs teams of coding agents in separate git worktrees.
-- **[Sortling](https://github.com/carteakey/sortling)**: tidies a Downloads folder with a local model, dry-run by default.
+- **[tokemon](https://github.com/carteakey/tokemon)** ([tokemon.lol](https://tokemon.lol)): tracks token use and cost across every coding agent I run.
+- **[orcherd](https://github.com/carteakey/orcherd)** ([orcherd.xyz](https://orcherd.xyz)): runs teams of coding agents in separate git worktrees.
+- **[sortling](https://github.com/carteakey/sortling)**: tidies a Downloads folder with a local model, dry-run by default.
 - **[alvidaa](https://github.com/carteakey/alvidaa)**: a home-screen launcher and root paths for Hisense VIDAA TVs.
-- **[Aidar](https://github.com/carteakey/aidar)** ([aidar.lol](https://aidar.lol)): measures AI-era writing drift across the web.
-- **Lytte**: self-hosted transcription and meeting notes. Coming soon.
+- **[aidar](https://github.com/carteakey/aidar)** ([aidar.lol](https://aidar.lol)): measures AI-era writing drift across the web.
+- **lytte**: self-hosted transcription and meeting notes. Coming soon.
 
 ## Local AI and self-hosting
 
-- **[L3MS](https://github.com/carteakey/l3ms)**: a local multi-modal model stack, running and orchestrating models locally.
+- **[l3ms](https://github.com/carteakey/l3ms)**: a local multi-modal model stack, running and orchestrating models locally.
 - **[server-compose](https://github.com/carteakey/server-compose)**: sample Docker Compose files for self-hosted apps.
 
 <img src="https://komarev.com/ghpvc/?username=carteakey&label=Visitors&color=0e75b6&style=flat" alt="carteakey" />
