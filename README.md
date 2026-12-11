@@ -1,6 +1,6 @@
 # Hi, I'm Kartikey 👋
 
-📍 **Toronto** | 🖥️ **Local-first AI & own-hardware builder** | 📊 **Data & LLMs by day**
+📍 **Toronto** | 🤖 **AIDHD builder** | 📊 **Data, evals & systems**
 
 Building local-first AI tools, mostly on hardware I own, and benchmarking everything.
 
@@ -122,6 +122,7 @@ Read my personal operating heuristics in **[CARTEAKEY.md](https://carteakey.dev/
 <details>
 <summary>Random Facts</summary>
 
+- Mild AIDHD (AI-induced ADHD): when agents drop the cost of "wait, could I just build that?" to zero, eight repos happen in a day
 - Favorite movie is *The Thing* (1982) by John Carpenter — and can (and will) rewatch *The Dark Knight* trilogy at any time
 - Massive Soulsborne fan: *Elden Ring* has eaten 233 hours of my Steam library, and *Bloodborne*'s lore lives rent-free in my head
 - Favorite album of all time is *OK Computer* by Radiohead
