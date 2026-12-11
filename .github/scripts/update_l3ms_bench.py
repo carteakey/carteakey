@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update the 12 GB RTX 4070 local leaders section in README.md from l3ms.carteakey.dev."""
+"""Update the 12 GB RTX 4070 local leaders badges in README.md from l3ms.carteakey.dev."""
 
 from __future__ import annotations
 
@@ -8,8 +8,10 @@ import re
 import sys
 import urllib.request
 from pathlib import Path
+from urllib.parse import urlencode
 
 DASHBOARD_META_URL = "https://l3ms.carteakey.dev/dashboard-meta.json"
+L3MS_SITE_URL = "https://l3ms.carteakey.dev"
 START_MARKER = "<!-- L3MS-BENCH:START -->"
 END_MARKER = "<!-- L3MS-BENCH:END -->"
 README_PATH = Path(__file__).resolve().parents[2] / "README.md"
@@ -37,21 +39,10 @@ def fetch_language_leaders(url: str = DASHBOARD_META_URL) -> list[dict[str, str]
     for item in spotlight:
         if not isinstance(item, dict) or item.get("lane") != "language":
             continue
-        slot = clean(item.get("slot"))
         title = clean(item.get("title"))
         headline = clean(item.get("headline"))
-        engine = clean(item.get("engine"))
-        quant = clean(item.get("quant"))
-        if slot and title and headline and engine and quant:
-            leaders.append(
-                {
-                    "slot": slot,
-                    "title": title,
-                    "headline": headline,
-                    "engine": engine,
-                    "quant": quant,
-                }
-            )
+        if title and headline:
+            leaders.append({"title": title, "headline": headline})
 
     if not leaders:
         raise ValueError(f"Dashboard metadata at {url} contained no language spotlight rows")
@@ -59,12 +50,23 @@ def fetch_language_leaders(url: str = DASHBOARD_META_URL) -> list[dict[str, str]
 
 
 def format_leaders(leaders: list[dict[str, str]]) -> str:
-    """Format language spotlight rows as Markdown list items safe for MD009/MD012."""
+    """Format language spotlight rows as flat-square shields.io badges safe for MD009/MD012."""
     lines = []
     for row in leaders:
+        short_metric = row["headline"].split("·")[0].strip()
+        query = urlencode(
+            {
+                "label": row["title"],
+                "message": short_metric,
+                "color": "76B900",
+                "style": "flat-square",
+                "logo": "nvidia",
+                "logoColor": "white",
+            }
+        )
+        alt_text = f"{row['title']}: {short_metric}".replace("]", r"\]")
         lines.append(
-            f"- **{row['slot']}:** `{row['title']}` — **{row['headline']}** "
-            f"(`{row['engine']}`, `{row['quant']}`)"
+            f"[![{alt_text}](https://img.shields.io/static/v1?{query})]({L3MS_SITE_URL})"
         )
     return "\n".join(lines)
 

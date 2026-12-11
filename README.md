@@ -93,33 +93,20 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 - [Notes on AI (Unsorted)](https://carteakey.dev/blog/notes-on-ai-unsorted/)
 <!-- BLOG-POST-LIST:END -->
 
-## Connect
+## Model Status
 
-<img src="https://komarev.com/ghpvc/?username=carteakey&label=Visitors&color=0e75b6&style=flat-square" alt="carteakey" />
-<a href="https://carteakey.dev"><img src="https://img.shields.io/badge/web-carteakey.dev-0e75b6?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="carteakey.dev" /></a>
-<a href="https://wiki.carteakey.dev"><img src="https://img.shields.io/badge/notes-wiki.carteakey.dev-0e75b6?style=flat-square&logo=obsidian&logoColor=white" alt="wiki.carteakey.dev" /></a>
-<a href="https://x.com/_carteakey"><img src="https://img.shields.io/badge/X-%40__carteakey-0e75b6?style=flat-square&logo=x&logoColor=white" alt="X @_carteakey" /></a>
-<a href="https://www.linkedin.com/in/kartikeychauhan/"><img src="https://img.shields.io/badge/LinkedIn-kartikeychauhan-0e75b6?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/carteakey"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="Follow carteakey" /></a>
-<a href="https://ko-fi.com/carteakey"><img src="https://img.shields.io/badge/Ko--fi-carteakey-0e75b6?style=flat-square&logo=kofi&logoColor=white" alt="Ko-fi" /></a>
-<a href="https://buymeacoffee.com/carteakey"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-carteakey-0e75b6?style=flat-square&logo=buymeacoffee&logoColor=white" alt="Buy Me a Coffee" /></a>
+Live stack at **[carteakey.dev/ai](https://carteakey.dev/ai/)** · coding rankings at **[model tier list](https://carteakey.dev/folio/model-tier-list/)** · 12 GB RTX 4070 leaderboard at **[l3ms.carteakey.dev](https://l3ms.carteakey.dev)**
 
----
-
-### Model Status
-
-- **What models am I using?** Live stack at **[carteakey.dev/ai](https://carteakey.dev/ai/)** and coding rankings on the **[model tier list](https://carteakey.dev/folio/model-tier-list/)**:
-  - **Plan & review (SOTA):** Claude Opus 5.5 (`Claude Code`) and Gemini 4 Carbon (`Antigravity`)
-  - **Build & parallel workers (cheap hosted):** DeepSeek V4.1 Flash (`Vibe CLI`), GLM-5.3 Flash (`ZCode CLI`), Gemini 4 Neon (`AI Studio`), and Nemotron 3.5 Super VL 120B fallback
-  - **Local (12 GB RTX 4070):** Qwen3.8-Flash-Next (`pi` on `llama-swap`) and Qwen4-35B-A3B (`Strata`) — live numbers at [l3ms.carteakey.dev](https://l3ms.carteakey.dev)
-
-#### 12 GB RTX 4070 Local Leaders ([l3ms.carteakey.dev](https://l3ms.carteakey.dev))
+[![Plan: Claude Opus 5.5](https://img.shields.io/static/v1?label=Plan&message=Claude+Opus+5.5&color=181717&style=flat-square&logo=anthropic&logoColor=white)](https://carteakey.dev/ai/)
+[![Plan: Gemini 4 Carbon](https://img.shields.io/static/v1?label=Plan&message=Gemini+4+Carbon&color=4285F4&style=flat-square&logo=googlegemini&logoColor=white)](https://carteakey.dev/ai/)
+[![Build: DeepSeek V4.1 Flash](https://img.shields.io/static/v1?label=Build&message=DeepSeek+V4.1+Flash&color=4D6BFE&style=flat-square)](https://carteakey.dev/ai/)
+[![Workers: GLM-5.3 Flash](https://img.shields.io/static/v1?label=Workers&message=GLM-5.3+Flash&color=2E7D32&style=flat-square)](https://carteakey.dev/ai/)
 
 <!-- L3MS-BENCH:START -->
-- **Primary Daily Driver (Preload):** `Qwen4 35B-A3B` — **131.2 t/s TG · 3,007 pp8k** (`strata-q4`, `UD-Q4_K_XL + NVMe Q8_0 PLE`)
-- **Fast Coding + Vision:** `Inkling 2 Mini` — **109.6 t/s fresh · 112.5 t/s edits** (`polystrata-4070`, `GSQ-RCO IQ3_S + DFlash 2`)
-- **Frontier MoE (Deep Reasoning):** `Qwen3.8-Flash-Next Plat` — **73.0 t/s TG · 1,888 pp8k** (`strata-lean`, `UD-IQ2_XS + NVMe Q8_0 PLE`)
-- **High-Speed QAT + MTP:** `Gemma 4 26B QAT + MTP` — **100.6 t/s TG · 128k ctx** (`llama.cpp-master`, `UD-Q4_K_XL QAT + MTP`)
+[![Qwen4 35B-A3B: 131.2 t/s TG](https://img.shields.io/static/v1?label=Qwen4+35B-A3B&message=131.2+t%2Fs+TG&color=76B900&style=flat-square&logo=nvidia&logoColor=white)](https://l3ms.carteakey.dev)
+[![Inkling 2 Mini: 109.6 t/s fresh](https://img.shields.io/static/v1?label=Inkling+2+Mini&message=109.6+t%2Fs+fresh&color=76B900&style=flat-square&logo=nvidia&logoColor=white)](https://l3ms.carteakey.dev)
+[![Qwen3.8-Flash-Next Plat: 73.0 t/s TG](https://img.shields.io/static/v1?label=Qwen3.8-Flash-Next+Plat&message=73.0+t%2Fs+TG&color=76B900&style=flat-square&logo=nvidia&logoColor=white)](https://l3ms.carteakey.dev)
+[![Gemma 4 26B QAT + MTP: 100.6 t/s TG](https://img.shields.io/static/v1?label=Gemma+4+26B+QAT+%2B+MTP&message=100.6+t%2Fs+TG&color=76B900&style=flat-square&logo=nvidia&logoColor=white)](https://l3ms.carteakey.dev)
 <!-- L3MS-BENCH:END -->
 
 ### Philosophy
@@ -145,3 +132,16 @@ curl -s https://carteakey.dev/CARTEAKEY.md
 - Still have a [guestbook](https://carteakey.dev/guestbook/) in 2026 — retro is in
 
 </details>
+
+---
+
+## Connect
+
+<img src="https://komarev.com/ghpvc/?username=carteakey&label=Visitors&color=0e75b6&style=flat-square" alt="carteakey" />
+<a href="https://carteakey.dev"><img src="https://img.shields.io/badge/web-carteakey.dev-0e75b6?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="carteakey.dev" /></a>
+<a href="https://wiki.carteakey.dev"><img src="https://img.shields.io/badge/notes-wiki.carteakey.dev-0e75b6?style=flat-square&logo=obsidian&logoColor=white" alt="wiki.carteakey.dev" /></a>
+<a href="https://x.com/_carteakey"><img src="https://img.shields.io/badge/X-%40__carteakey-0e75b6?style=flat-square&logo=x&logoColor=white" alt="X @_carteakey" /></a>
+<a href="https://www.linkedin.com/in/kartikeychauhan/"><img src="https://img.shields.io/badge/LinkedIn-kartikeychauhan-0e75b6?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/carteakey"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="Follow carteakey" /></a>
+<a href="https://ko-fi.com/carteakey"><img src="https://img.shields.io/badge/Ko--fi-carteakey-0e75b6?style=flat-square&logo=kofi&logoColor=white" alt="Ko-fi" /></a>
+<a href="https://buymeacoffee.com/carteakey"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-carteakey-0e75b6?style=flat-square&logo=buymeacoffee&logoColor=white" alt="Buy Me a Coffee" /></a>
