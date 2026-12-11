@@ -113,11 +113,24 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
   - **Build & parallel workers (cheap hosted):** DeepSeek V4.1 Flash (`Vibe CLI`), GLM-5.3 Flash (`ZCode CLI`), Gemini 4 Neon (`AI Studio`), and Nemotron 3.5 Super VL 120B fallback
   - **Local (12 GB RTX 4070):** Qwen3.8-Flash-Next (`pi` on `llama-swap`) and Qwen4-35B-A3B (`Strata`) — live numbers at [l3ms.carteakey.dev](https://l3ms.carteakey.dev)
 
+#### 12 GB RTX 4070 Local Leaders ([l3ms.carteakey.dev](https://l3ms.carteakey.dev))
+
+<!-- L3MS-BENCH:START -->
+- **Primary Daily Driver (Preload):** `Qwen4 35B-A3B` — **131.2 t/s TG · 3,007 pp8k** (`strata-q4`, `UD-Q4_K_XL + NVMe Q8_0 PLE`)
+- **Fast Coding + Vision:** `Inkling 2 Mini` — **109.6 t/s fresh · 112.5 t/s edits** (`polystrata-4070`, `GSQ-RCO IQ3_S + DFlash 2`)
+- **Frontier MoE (Deep Reasoning):** `Qwen3.8-Flash-Next Plat` — **73.0 t/s TG · 1,888 pp8k** (`strata-lean`, `UD-IQ2_XS + NVMe Q8_0 PLE`)
+- **High-Speed QAT + MTP:** `Gemma 4 26B QAT + MTP` — **100.6 t/s TG · 128k ctx** (`llama.cpp-master`, `UD-Q4_K_XL QAT + MTP`)
+<!-- L3MS-BENCH:END -->
+
 ### Philosophy
 
 > Own the stack, measure everything, keep the receipts.
 
 Read my personal operating heuristics in **[CARTEAKEY.md](https://carteakey.dev/CARTEAKEY.md)** (*"`CLAUDE.md`, but written for me"*), browse the unified timeline at [carteakey.dev/feed](https://carteakey.dev/feed/), or wander through my networked notes at [wiki.carteakey.dev](https://wiki.carteakey.dev).
+
+```bash
+curl -s https://carteakey.dev/CARTEAKEY.md
+```
 
 <details>
 <summary>Random Facts</summary>
