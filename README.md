@@ -49,9 +49,9 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 - 📺 **[alvidaa](https://github.com/carteakey/alvidaa)** ([docs](https://carteakey.github.io/alvidaa/)) — a home-screen launcher and root paths for Hisense VIDAA TVs (2024+ firmware)
 - 🛰️ **[garminageddon](https://github.com/carteakey/garminageddon)** — reverse-engineering a 2012 Garmin nüvi 2595 with end-to-end custom firmware updates on hardware
 - 🐳 **[server-compose](https://github.com/carteakey/server-compose)** ([docs](https://carteakey.github.io/server-compose/)) — sample Docker Compose files for self-hosted apps
-- 🪟 **[window.carteakey.dev](https://github.com/carteakey/window.carteakey.dev)** — live window cam stream via Raspberry Pi, `rpicam-vid`, HLS, and Cloudflare Tunnel
+- 🪟 **[window.carteakey.dev](https://github.com/carteakey/window.carteakey.dev)** ([window.carteakey.dev](https://window.carteakey.dev)) — live window cam stream via Raspberry Pi, `rpicam-vid`, HLS, and Cloudflare Tunnel
 - 🎬 **[cinemattr](https://github.com/carteakey/cinemattr)** ([cinemattr-ca.vercel.app](https://cinemattr-ca.vercel.app)) — search movies by plot in plain English (FastAPI + DuckDB VSS + SvelteKit)
-- 🌱 **[wiki.carteakey.dev](https://github.com/carteakey/wiki.carteakey.dev)** ([notes](https://notes-carteakey-dev.vercel.app)) — public digital garden and networked notes powered by Quartz
+- 🌱 **[wiki.carteakey.dev](https://github.com/carteakey/wiki.carteakey.dev)** ([wiki.carteakey.dev](https://wiki.carteakey.dev)) — public digital garden and networked notes powered by Quartz
 
 <details>
 <summary>Earlier &amp; Archived</summary>
@@ -65,6 +65,15 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 - 🕸️ **[LAKR](https://github.com/carteakey/LAKR)** *(archived)* — LLM-augmented knowledge-graph recommendation system
 
 </details>
+
+## Sites & Subdomains
+
+- 🌐 **[carteakey.dev](https://carteakey.dev)** — essays, benchmarks, [`/now`](https://carteakey.dev/now/), [`/uses`](https://carteakey.dev/uses/), [`/data`](https://carteakey.dev/data/), and a [`/guestbook`](https://carteakey.dev/guestbook/)
+- 🧠 **[l3ms.carteakey.dev](https://l3ms.carteakey.dev)** — live local-inference leaderboard and serving profiles measured on my 12 GB RTX 4070
+- 🖼️ **[walls.carteakey.dev](https://walls.carteakey.dev)** — wallpaper archive (halftone, dither, anime, posters, album covers) syncing daily plates via `/today/desktop` and `/today/phone`
+- 🪟 **[window.carteakey.dev](https://window.carteakey.dev)** — live window cam to a Toronto intersection (Raspberry Pi 4B + Pi camera + HLS + Cloudflare Tunnel)
+- 🌱 **[wiki.carteakey.dev](https://wiki.carteakey.dev)** — public digital garden and networked notes powered by Quartz
+- 📦 **`img.carteakey.dev`** — Cloudflare R2 + Worker image store keeping media bytes out of git history
 
 ## GitHub Activity
 
@@ -91,7 +100,7 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 
 <img src="https://komarev.com/ghpvc/?username=carteakey&label=Visitors&color=0e75b6&style=flat-square" alt="carteakey" />
 <a href="https://carteakey.dev"><img src="https://img.shields.io/badge/web-carteakey.dev-0e75b6?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="carteakey.dev" /></a>
-<a href="https://notes-carteakey-dev.vercel.app"><img src="https://img.shields.io/badge/notes-wiki.carteakey.dev-0e75b6?style=flat-square&logo=obsidian&logoColor=white" alt="wiki.carteakey.dev" /></a>
+<a href="https://wiki.carteakey.dev"><img src="https://img.shields.io/badge/notes-wiki.carteakey.dev-0e75b6?style=flat-square&logo=obsidian&logoColor=white" alt="wiki.carteakey.dev" /></a>
 <a href="https://x.com/_carteakey"><img src="https://img.shields.io/badge/X-%40__carteakey-0e75b6?style=flat-square&logo=x&logoColor=white" alt="X @_carteakey" /></a>
 <a href="https://www.linkedin.com/in/kartikeychauhan/"><img src="https://img.shields.io/badge/LinkedIn-kartikeychauhan-0e75b6?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/carteakey"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="Follow carteakey" /></a>
@@ -100,18 +109,28 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 
 ---
 
+### Model Status
+
+- **What models am I using?** Live stack at **[carteakey.dev/ai](https://carteakey.dev/ai/)** and coding rankings on the **[model tier list](https://carteakey.dev/folio/model-tier-list/)**:
+  - **Plan & review (SOTA):** Claude Opus 5.5 (`Claude Code`) and Gemini 4 Carbon (`Antigravity`)
+  - **Build & parallel workers (cheap hosted):** DeepSeek V4.1 Flash (`Vibe CLI`), GLM-5.3 Flash (`ZCode CLI`), Gemini 4 Neon (`AI Studio`), and Nemotron 3.5 Super VL 120B fallback
+  - **Local (12 GB RTX 4070):** Qwen3.8-Flash-Next (`pi` on `llama-swap`) and Qwen4-35B-A3B (`Strata`) — live numbers at [l3ms.carteakey.dev](https://l3ms.carteakey.dev)
+
 ### Philosophy
 
 > Own the stack, measure everything, keep the receipts.
 
-Browse the unified timeline at [carteakey.dev/feed](https://carteakey.dev/feed/) or wander through my networked notes at [wiki.carteakey.dev](https://notes-carteakey-dev.vercel.app).
+Read my personal operating heuristics in **[CARTEAKEY.md](https://carteakey.dev/CARTEAKEY.md)** (*"`CLAUDE.md`, but written for me"*), browse the unified timeline at [carteakey.dev/feed](https://carteakey.dev/feed/), or wander through my networked notes at [wiki.carteakey.dev](https://wiki.carteakey.dev).
 
 <details>
 <summary>Random Facts</summary>
 
-- Squeezing 35B MoE models and draft decoders onto a single 12 GB RTX 4070
-- Will happily reverse-engineer a Hisense TV or a 2012 Garmin nüvi if it runs code
-- Streams a live window camera off a Raspberry Pi on a public subdomain
-- Built a token tracker with an evolving creature so burning tokens feels slightly accountable
+- Favorite movie is *The Thing* (1982) by John Carpenter — and can (and will) rewatch *The Dark Knight* trilogy at any time
+- Massive Soulsborne fan: *Elden Ring* has eaten 233 hours of my Steam library, and *Bloodborne*'s lore lives rent-free in my head
+- Favorite album of all time is *OK Computer* by Radiohead
+- My gaming habit is the only reason I own an NVIDIA GPU — now it runs local models on a dual-boot CachyOS rig
+- Organize my life in an Obsidian vault called **Vault 76** (yes, like Fallout), and publish my personal operating heuristics at [carteakey.dev/CARTEAKEY.md](https://carteakey.dev/CARTEAKEY.md)
+- Rooted my Hisense TV to block telemetry, run Doom, and replace the ad home screen (and logged vendor advisory `VIDAA-PSIRT-2026-005`)
+- Still have a [guestbook](https://carteakey.dev/guestbook/) in 2026 — retro is in
 
 </details>
