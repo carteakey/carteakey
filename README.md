@@ -49,7 +49,6 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 - 📺 **[alvidaa](https://github.com/carteakey/alvidaa)** ([docs](https://carteakey.github.io/alvidaa/)) — a home-screen launcher and root paths for Hisense VIDAA TVs (2024+ firmware)
 - 🛰️ **[garminageddon](https://github.com/carteakey/garminageddon)** — reverse-engineering a 2012 Garmin nüvi 2595 with end-to-end custom firmware updates on hardware
 - 🐳 **[server-compose](https://github.com/carteakey/server-compose)** ([docs](https://carteakey.github.io/server-compose/)) — sample Docker Compose files for self-hosted apps
-- 🪟 **[window.carteakey.dev](https://github.com/carteakey/window.carteakey.dev)** ([window.carteakey.dev](https://window.carteakey.dev)) — live window cam stream via Raspberry Pi, `rpicam-vid`, HLS, and Cloudflare Tunnel
 - 🎬 **[cinemattr](https://github.com/carteakey/cinemattr)** ([cinemattr-ca.vercel.app](https://cinemattr-ca.vercel.app)) — search movies by plot in plain English (FastAPI + DuckDB VSS + SvelteKit)
 - 🌱 **[wiki.carteakey.dev](https://github.com/carteakey/wiki.carteakey.dev)** ([wiki.carteakey.dev](https://wiki.carteakey.dev)) — public digital garden and networked notes powered by Quartz
 
@@ -71,9 +70,7 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 - 🌐 **[carteakey.dev](https://carteakey.dev)** — essays, benchmarks, [`/now`](https://carteakey.dev/now/), [`/uses`](https://carteakey.dev/uses/), [`/data`](https://carteakey.dev/data/), and a [`/guestbook`](https://carteakey.dev/guestbook/)
 - 🧠 **[l3ms.carteakey.dev](https://l3ms.carteakey.dev)** — live local-inference leaderboard and serving profiles measured on my 12 GB RTX 4070
 - 🖼️ **[walls.carteakey.dev](https://walls.carteakey.dev)** — wallpaper archive (halftone, dither, anime, posters, album covers) syncing daily plates via `/today/desktop` and `/today/phone`
-- 🪟 **[window.carteakey.dev](https://window.carteakey.dev)** — live window cam to a Toronto intersection (Raspberry Pi 4B + Pi camera + HLS + Cloudflare Tunnel)
 - 🌱 **[wiki.carteakey.dev](https://wiki.carteakey.dev)** — public digital garden and networked notes powered by Quartz
-- 📦 **`img.carteakey.dev`** — Cloudflare R2 + Worker image store keeping media bytes out of git history
 
 ## GitHub Activity
 
