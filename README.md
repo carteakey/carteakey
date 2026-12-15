@@ -86,11 +86,11 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 ## Latest from carteakey.dev
 
 <!-- BLOG-POST-LIST:START -->
+- [Auditing Coding Harnesses and Desktop Apps for SSD Wear](https://carteakey.dev/blog/auditing-my-fleet-for-ssd-wear/)
 - [Running Qwen4-35B-A3B on an RTX 4070: 218 tok/s With Full Q8_0 PLE](https://carteakey.dev/blog/local-inference/running-qwen4-35b-a3b-on-an-rtx-4070/)
 - [Optimizing Inkling 2 Mini on an RTX 4070: From 5.9 to 109.6 tok/s](https://carteakey.dev/blog/local-inference/optimizing-inkling-2-mini-on-an-rtx-4070/)
 - [alvidaa: root access to VIDAA OS](https://carteakey.dev/blog/alvidaa/alvidaa/)
 - [The Rise of Overfit Inference Engines](https://carteakey.dev/blog/local-inference/the-rise-of-overfit-inference-engines/)
-- [Notes on AI (Unsorted)](https://carteakey.dev/blog/notes-on-ai-unsorted/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Model Status
