@@ -103,7 +103,7 @@ Live stack at **[carteakey.dev/ai](https://carteakey.dev/ai/)** · coding rankin
 [![Workers: GLM-5.3 Flash](https://img.shields.io/static/v1?label=Workers&message=GLM-5.3+Flash&color=2E7D32&style=flat-square)](https://carteakey.dev/ai/)
 
 <!-- L3MS-BENCH:START -->
-[![Qwen4 35B-A3B: 131.2 t/s TG](https://img.shields.io/static/v1?label=Qwen4+35B-A3B&message=131.2+t%2Fs+TG&color=76B900&style=flat-square&logo=nvidia&logoColor=white)](https://l3ms.carteakey.dev)
+[![Qwen4 35B-A3B: 218.2 t/s sampled](https://img.shields.io/static/v1?label=Qwen4+35B-A3B&message=218.2+t%2Fs+sampled&color=76B900&style=flat-square&logo=nvidia&logoColor=white)](https://l3ms.carteakey.dev)
 [![Inkling 2 Mini: 109.6 t/s fresh](https://img.shields.io/static/v1?label=Inkling+2+Mini&message=109.6+t%2Fs+fresh&color=76B900&style=flat-square&logo=nvidia&logoColor=white)](https://l3ms.carteakey.dev)
 [![Qwen3.8-Flash-Next Plat: 73.0 t/s TG](https://img.shields.io/static/v1?label=Qwen3.8-Flash-Next+Plat&message=73.0+t%2Fs+TG&color=76B900&style=flat-square&logo=nvidia&logoColor=white)](https://l3ms.carteakey.dev)
 [![Gemma 4 26B QAT + MTP: 100.6 t/s TG](https://img.shields.io/static/v1?label=Gemma+4+26B+QAT+%2B+MTP&message=100.6+t%2Fs+TG&color=76B900&style=flat-square&logo=nvidia&logoColor=white)](https://l3ms.carteakey.dev)
