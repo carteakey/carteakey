@@ -14,7 +14,7 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 ## Start Here
 
 - 🐳 **[server-compose](https://github.com/carteakey/server-compose)** ([docs](https://carteakey.github.io/server-compose/), 185+ stars) — sample Docker Compose files for self-hosted apps
-- 📺 **[alvidaa](https://github.com/carteakey/alvidaa)** ([docs](https://carteakey.github.io/alvidaa/), 144+ stars) — a home-screen launcher and root paths for Hisense VIDAA TVs
+- 📺 **[alvidaa](https://github.com/carteakey/alvidaa)** ([docs](https://carteakey.github.io/alvidaa/), 154+ stars) — a home-screen launcher and root paths for Hisense VIDAA TVs
 - 🧠 **[l3ms](https://github.com/carteakey/l3ms)** ([l3ms.carteakey.dev](https://l3ms.carteakey.dev), 20+ stars) — a local multi-modal model stack, running and orchestrating models locally
 - 🌳 **[orcherd](https://github.com/carteakey/orcherd)** ([orcherd.xyz](https://orcherd.xyz)) — runs teams of coding agents in separate git worktrees
 - 👾 **[tokemon](https://github.com/carteakey/tokemon)** ([tokemon.lol](https://tokemon.lol)) — tracks token use and cost across every coding agent I run, with a tiny evolving creature
@@ -27,7 +27,7 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 - 🌳 **[orcherd](https://github.com/carteakey/orcherd)** ([orcherd.xyz](https://orcherd.xyz)) — multi-agent team orchestration, persistent seats, task DAGs, and git worktrees on `herdr-core`
 - 👾 **[tokemon](https://github.com/carteakey/tokemon)** ([tokemon.lol](https://tokemon.lol)) — local-first token analytics across coding agents, with a tiny evolving creature
 - 🚨 **[panik](https://github.com/carteakey/panik)** — lightweight, agent-driven homelab incident and maintenance board with native Streamable HTTP MCP
-- 🗄️ **[vault-mcp](https://github.com/carteakey/vault-mcp)** — generalized git-backed Obsidian vault MCP server over Streamable HTTP
+- 🗄️ **[mcpidian](https://github.com/carteakey/mcpidian)** — generalized git-backed Obsidian & Quartz vault MCP server (FastMCP Streamable HTTP)
 - 🧰 **[skillrex](https://github.com/carteakey/skillrex)** — personal, portable repository of AI-agent skills and workflows
 - 🦴 **[wikibones](https://github.com/carteakey/wikibones)** — minimal scaffold for LLM-maintained personal wikis (`llm-wiki` pattern)
 - 📊 **[claude-databricks-eda](https://github.com/carteakey/claude-databricks-eda)** — using coding agents for exploratory data analysis on Databricks
@@ -42,7 +42,7 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 - 🎙️ **[chirptype](https://github.com/carteakey/chirptype)** — on-device voice-to-text hotkey app for macOS and Windows
 - 📡 **[aidar](https://github.com/carteakey/aidar)** ([aidar.lol](https://aidar.lol)) — detects AI-era writing signals and stylistic drift at scale
 - 🍌 **[overripe](https://github.com/carteakey/overripe)** — restyle folders of images in batch, cached and cost-tracked
-- 📝 **lytte** — self-hosted transcription and meeting notes. Coming soon.
+- 🧹 **[rotk9](https://github.com/carteakey/rotk9)** — brainrot K9: filter a timeline with a local decision model (POC)
 
 ### Hardware Hacks & Self-Hosting
 
@@ -53,9 +53,26 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 - 🌱 **[wiki.carteakey.dev](https://github.com/carteakey/wiki.carteakey.dev)** ([wiki.carteakey.dev](https://wiki.carteakey.dev)) — public digital garden and networked notes powered by Quartz
 
 <details>
+<summary>Hardware Liberated</summary>
+
+- 📺 **Hisense VIDAA TV** — rooted to block telemetry and replace the ad home screen (vendor advisory `VIDAA-PSIRT-2026-005`), Doom included
+- 🛰️ **Garmin nüvi 2595 (2012)** — bootloader reverse-engineered, custom-firmware update chain proven end-to-end on hardware
+
+</details>
+
+### Personal Tools
+
+- 💰 **[loonatic](https://github.com/carteakey/loonatic)** — get a grip on your money: self-hosted finance with ledger, imports, and briefings
+
+### Coming Soon
+
+- 📝 **lytte** — self-hosted transcription and meeting notes, private and local-first
+- 🗺️ **topoi** — a private, self-hosted field book for places you mean to go
+- 🩺 **somalog** — a private, self-hosted health-record review workspace
+
+<details>
 <summary>Earlier &amp; Archived</summary>
 
-- 💰 **[clawfin](https://github.com/carteakey/clawfin)** — get a grip on your money
 - 📓 **[vault-76-template](https://github.com/carteakey/vault-76-template)** — Obsidian PKM vault template with numbered folders and mental models
 - 📄 **[render-ui](https://github.com/carteakey/render-ui)** — lightweight local web UI for editing RenderCV YAML and generating PDF resumes
 - 🖼️ **[wa-suite](https://github.com/carteakey/wa-suite)** — clean up WhatsApp images using a VLM
