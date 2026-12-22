@@ -103,11 +103,11 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 ## Latest from carteakey.dev
 
 <!-- BLOG-POST-LIST:START -->
+- [Running NemoChonk 95B-A7B on an RTX 4070: From 19 to 50+ tok/s](https://carteakey.dev/blog/local-inference/nemochonk-95b-on-an-rtx-4070/)
 - [Strata vs llama.cpp: Does It Actually Lose Quality?](https://carteakey.dev/blog/local-inference/strata-vs-llama-cpp/)
 - [Auditing Coding Harnesses and Desktop Apps for SSD Wear](https://carteakey.dev/blog/auditing-my-fleet-for-ssd-wear/)
 - [Running Qwen4-35B-A3B on an RTX 4070: 218 tok/s With Full Q8_0 PLE](https://carteakey.dev/blog/local-inference/running-qwen4-35b-a3b-on-an-rtx-4070/)
 - [Optimizing Inkling 2 Mini on an RTX 4070: From 5.9 to 109.6 tok/s](https://carteakey.dev/blog/local-inference/optimizing-inkling-2-mini-on-an-rtx-4070/)
-- [alvidaa: root access to VIDAA OS](https://carteakey.dev/blog/alvidaa/alvidaa/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Model Status
