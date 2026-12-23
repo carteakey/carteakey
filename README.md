@@ -103,11 +103,11 @@ Building local-first AI tools, mostly on hardware I own, and benchmarking everyt
 ## Latest from carteakey.dev
 
 <!-- BLOG-POST-LIST:START -->
+- [Fitting a Dense 30B on a 12 GB GPU: An Early Look at Muse Glimmer 1.5](https://carteakey.dev/blog/local-inference/muse-glimmer-30b-on-an-rtx-4070/)
 - [Running NemoChonk 95B on a 12 GB GPU Without Quantizing It Further](https://carteakey.dev/blog/local-inference/nemochonk-95b-on-an-rtx-4070/)
 - [Strata vs llama.cpp: Does It Actually Lose Quality?](https://carteakey.dev/blog/local-inference/strata-vs-llama-cpp/)
 - [Auditing Coding Harnesses and Desktop Apps for SSD Wear](https://carteakey.dev/blog/auditing-my-fleet-for-ssd-wear/)
 - [Running Qwen4-35B-A3B on an RTX 4070: 218 tok/s With Full Q8_0 PLE](https://carteakey.dev/blog/local-inference/running-qwen4-35b-a3b-on-an-rtx-4070/)
-- [Optimizing Inkling 2 Mini on an RTX 4070: From 5.9 to 109.6 tok/s](https://carteakey.dev/blog/local-inference/optimizing-inkling-2-mini-on-an-rtx-4070/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Model Status
